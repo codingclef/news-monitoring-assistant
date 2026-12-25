@@ -5,6 +5,8 @@
 NaverとDaumのニュースを収集し、GPT AIが記事を自動分類してExcelに出力するWebアプリケーションです。
 Streamlitで動作し、韓国語・日本語のUIに対応しています。
 
+- **ライブアプリ**: [news-monitoring-assistant.streamlit.app](https://news-monitoring-assistant.streamlit.app)
+
 ---
 
 ## 主な機能

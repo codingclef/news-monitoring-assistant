@@ -5,6 +5,8 @@
 네이버·다음 뉴스를 수집하고, GPT AI가 기사를 자동 분류하여 엑셀로 출력하는 웹 애플리케이션입니다.
 Streamlit으로 구동되며, 한국어·일본어 UI를 지원합니다.
 
+- **라이브 앱**: [news-monitoring-assistant.streamlit.app](https://news-monitoring-assistant.streamlit.app)
+
 ---
 
 ## 주요 기능

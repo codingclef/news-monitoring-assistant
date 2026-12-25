@@ -5,6 +5,8 @@
 A web application that collects news from Naver and Daum, automatically classifies articles using GPT AI, and exports the results to Excel.
 Built with Streamlit and supports Korean and Japanese UI.
 
+- **Live App**: [news-monitoring-assistant.streamlit.app](https://news-monitoring-assistant.streamlit.app)
+
 ---
 
 ## Features
